@@ -1,0 +1,6 @@
+{
+  "name": "STEMX AI",
+  "description": "100% offline professional Android music stem separator producing synchronized Vocals, Drums, and Melody WAV stems with local ONNX Runtime inference, native DSP, BPM detection, and music theory analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
